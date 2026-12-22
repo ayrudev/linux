@@ -10,9 +10,7 @@ O **sistema de arquivos** é o conjunto de mecanismos e estruturas que permite a
 
 - **Filesystem**: como os dados são armazenados e organizados em um dispositivo.
 - **Hierarquia de diretórios**: como os arquivos e diretórios são apresentados e organizados para o usuário.
-
-Nesta aula, o foco principal é a hierarquia de diretórios do Linux e a forma de indicar a localização dos arquivos.
-
+****
 ## 2. A hierarquia de diretórios do Linux
 
 No Linux, os diretórios são organizados em uma estrutura em forma de árvore. Essa árvore começa em um diretório especial chamado **root**, representado por uma barra:
